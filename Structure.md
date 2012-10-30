@@ -1,6 +1,4 @@
-﻿## Structure
-
-![Structure des applications DucksManager](http://www.ducksmanager.net/Structure.png)
+﻿![Structure des applications DucksManager](http://www.ducksmanager.net/Structure.png)
 
 ### Généralités
 
@@ -15,9 +13,12 @@ DucksManager peut être décomposé en 3 parties :
 
 ### ducksmanager.net
 
+TODO
 
 ### Fonctionnement du serveur virtuel
 
+TODO
 
 ### What The Duck
 
+TODO

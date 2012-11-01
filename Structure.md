@@ -13,11 +13,18 @@ DucksManager peut être décomposé en 3 parties :
 
 ### ducksmanager.net
 
-TODO
+DucksManager propose de nombreuses fonctionnalités. Ce wiki n'est pas la place pour en faire la publicité, nous nous concentrons ici sur leurs aspects techniques :
+* Gestion de collection, statistiques : [DucksManager et Inducks]
+* [Impression de collection]
+* Agrandir ma collection : [Suggestions d'achats]
+* [La bibliothèque DucksManager]
 
 ### Fonctionnement du serveur virtuel
 
-TODO
+* [Généralités](Serveur virtuel) : Utilité, liens avec WhatTheDuck
+* [CoaDbMaker]
+* [EdgeCreator]
+
 
 ### What The Duck
 

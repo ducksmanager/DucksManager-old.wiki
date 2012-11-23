@@ -13,4 +13,4 @@ DucksManager utilise les données fournies par Inducks dans de nombreuses pages 
 
 
 Inducks propose une liste de fichiers au format ISV (données textuelles séparées par le caractère "^"), contenant l'ensemble des informations d'indexation qui constituent sa base de données. 
-A intervalles réguliers, DucksManager récupére cette liste de fichiers au niveau du [[Serveur virtuel]], et y reconstitue une base de données (ce procédé est détaillé dans la section [[CoaDbMaker]]. De cette manière, il n'est pas nécessaire de solliciter le site Inducks à chaque requête d'utilisateur : il suffit simplement d'envoyer la requête, à distance, au serveur virtuel.
+A intervalles réguliers, DucksManager récupére cette liste de fichiers au niveau du [[Serveur virtuel]], et y reconstitue une base de données (ce procédé est détaillé dans la section [[CoaDbMaker]]). De cette manière, il n'est pas nécessaire de solliciter le site Inducks à chaque requête d'utilisateur : il suffit simplement d'envoyer la requête, à distance, au serveur virtuel.

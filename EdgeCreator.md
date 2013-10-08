@@ -10,3 +10,5 @@ La création d'une tranche se déroule en plusieurs étapes :
 Plusieurs outils permettent de faciliter l'édition d'une tranche :
 * Zoom : L'utilisateur peut choisir les valeurs 1, 1.5, 2, 4 et 8. Toutes les prévisualisations d'étapes sont alors actualisées avec le zoom choisi. La valeur 1.5 correspond au zoom utilisé lors de l'affichage des tranches dans la bibliothèque DucksManager.
 * Photo : en cliquant sur l'icône "Photo" situé dans la barre de menu, l'utilisateur peut indiquer l'emplacement d'une photo de la tranche sur son ordinateur. Elle sera placée à côté de l'aperçu de tranche finale, afin que l'utilisateur puisse aisément comparer la tranche conçue de la tranche originale.
+
+﻿![Structure d'EdgeCreator et dépendances avec DucksManager](http://www.gliffy.com/go/publish/image/4959615/L.png)

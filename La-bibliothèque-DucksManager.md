@@ -7,7 +7,7 @@ Quelques règles de gestion :
 * Le type de bois de la bibliothèque et des étagères peut également être personnalité par l'utilisateur. Par défaut, les types de bois utilisés sont respectivement HONDURAS MAHOGANY (acajou) et KNOTTY PINE (pin).
 
 Le déroulement de la génération de la bibliothèque est le suivant :
-* Lors du chargement de la page "Ma bibliothèque", la collection de l'utilisateur connecté est analysée (voir Edge.class.php::getPourcentageVisible() ) Pour chaque numéro, le traitement suivant est effectué (voir Edge.class.php:Edge() ):
+* Lors du chargement de la page "Ma bibliothèque", la collection de l'utilisateur connecté est analysée (voir [Edge.class.php](../../DucksManager/tree/master/Edge.class.php)::getPourcentageVisible() ) Pour chaque numéro, le traitement suivant est effectué (voir [Edge.class.php](../../DucksManager/tree/master/Edge.class.php):Edge() ):
  * Une requête est effectuée pour déterminée si le numéro est visible : ce sera le cas s'il est présent dans la table tranches_pretes et si le fichier image correspond existe réellement sur le serveur (il sera recherché dans edges/\<pays\>/gen/\<magazine\>.\<numero\>.png).
  * Si l'image existe, ses dimensions (hauteur et épaisseur de la tranche) sont stockées, et l'élément suivant est ajouté au code HTML qui sera intégré à la page :
 ```

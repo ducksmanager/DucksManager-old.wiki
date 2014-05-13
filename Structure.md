@@ -22,7 +22,7 @@ DucksManager propose de nombreuses fonctionnalités. Ce wiki n'est pas la place 
 ### Fonctionnement du serveur dédié
 
 * [[CoaDbMaker]] : l'utilitaire lancé quotidiennement et permettant la reproduction de la base de données Inducks sur le serveur dédié
-* [[EdgeCreator]] : un utilitaire graphique permettant la création de tranches pour la bibliothèque DucksManager
+* [EdgeCreator (wiki séparé)](https://github.com/bperel/EdgeCreator/wiki) : un utilitaire graphique permettant la création de tranches pour la bibliothèque DucksManager
 
 
 ### What The Duck

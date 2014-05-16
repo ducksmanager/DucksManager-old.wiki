@@ -1,3 +1,4 @@
 ﻿Une fois le dépôt cloné, les actions suivantes sont à mener :
 - Créer un fichier nommé "Database.priv.class.php" sous le répertoire (également à créer) "_priv". Le compléter avec les informations d'accès à la base.
-- Créer la base de données au moyen du fichier SQL présent dans [db/structure_generale.sql](../../DucksManager/tree/master/db/structure_generale.sql)
+- Créer la base de données au moyen du fichier SQL présent dans [db/structure_generale.sql](../../tree/master/db/structure_generale.sql)
+- Copier le contenu du répertoire [hooks](../../tree/master/hooks) dans le répertoire .git/hooks situé à la racine du répertoire cloné. Ces hooks permettent de commiter le fichier SQL de structure de la base lorsque des changements ont été apportés à la base de données locale.

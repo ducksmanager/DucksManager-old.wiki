@@ -1,4 +1,4 @@
-﻿![Structure des applications DucksManager](http://www.gliffy.com/go/publish/image/3039877/L.png)
+﻿![Structure des applications DucksManager](https://raw.githubusercontent.com/bperel/DucksManager/master/server_architecture.png)
 
 ### Généralités
 
